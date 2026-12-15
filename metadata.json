@@ -1,0 +1,6 @@
+{
+  "name": "Majestic Photobooth Canada",
+  "description": "Premium photo booth, 360 video, and interactive event experiences for weddings, corporate galas, and brand activations across Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
